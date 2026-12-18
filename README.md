@@ -37,4 +37,12 @@ La superficie minera de cada año pasó de unas 9 000 ha en 2014 a más de 21 00
 
 En `resultados/` están las hectáreas de minería por año y modelo, y la tabla de validación del test retenido.
 
-Jean Carlos Pérez Vega · Maestría en Inteligencia Artificial, UNMSM
+## Conclusiones
+
+Los mosaicos medoid Landsat 8/9 con índices espectrales y LST permiten seguir la minería aluvial año a año en Madre de Dios. Los tres modelos superan el 89 % de exactitud en el test retenido; SVM es el mejor (92,2 %, kappa 0,896), pero RF y XGBoost dan prácticamente la misma serie de superficies, así que la tendencia no depende del modelo elegido.
+
+La minería activa pasó de unas 9 000 ha en 2014 a más de 21 000 ha en 2025, y entre 2015 y 2025 se acumulan 25 325 ha nuevas. Exigir que un píxel aparezca dos años seguidos reduce las falsas detecciones por nubes o sombras. Como trabajo pendiente queda validar con datos de campo o imágenes de mayor resolución y separar la minería activa de la abandonada.
+
+**Declaration of generative AI use.** The author used Claude (Anthropic) as an assistant to organize the repository, draft its documentation (README), and review the comments in the Earth Engine scripts and Python notebooks. The research problem, methodology, training polygons, model selection and tuning, validation, results, and conclusions were developed and validated by the author.
+
+Jean Carlos Perez Vega · Maestría en Inteligencia Artificial, UNMSM
