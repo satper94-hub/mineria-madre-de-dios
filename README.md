@@ -50,6 +50,6 @@ Los mosaicos medoid Landsat 8/9 con índices espectrales y LST permiten seguir l
 
 La minería activa pasó de unas 9 000 ha en 2014 a más de 21 000 ha en 2025, y entre 2015 y 2025 se acumulan 25 325 ha nuevas. Exigir que un píxel aparezca dos años seguidos reduce las falsas detecciones por nubes o sombras. Como trabajo pendiente queda validar con datos de campo o imágenes de mayor resolución y separar la minería activa de la abandonada.
 
-**Declaration of generative AI use.** The author used Claude (Anthropic) as an assistant to organize the repository, draft its documentation (README), and review the comments in the Earth Engine scripts and Python notebooks. The research problem, methodology, training polygons, model selection and tuning, validation, results, and conclusions were developed and validated by the author.
+**Declaration of generative AI use.** The authors used Claude (Anthropic) as an assistant to organize the repository, draft its documentation (README), and review the comments in the Earth Engine scripts and Python notebooks. The research problem, methodology, training polygons, model selection and tuning, validation, results, and conclusions were developed and validated by the authors.
 
 Jean Carlos Perez Vega · Maestría en Inteligencia Artificial, UNMSM
