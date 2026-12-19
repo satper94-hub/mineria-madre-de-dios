@@ -6,6 +6,13 @@ Mapeo anual de la minería aurífera aluvial con mosaicos medoid Landsat 8/9 y c
 
 *Año de primera detección con RF. Un píxel cuenta como minería cuando aparece dos años seguidos; así se acumulan 25 325 ha entre 2015 y 2025.*
 
+## Equipo
+
+Integrantes y colaboradores:
+
+- Jean Carlos Perez ([@satper94-hub](https://github.com/satper94-hub))
+- Elvis Candia ([@ElvisCO1](https://github.com/ElvisCO1))
+
 | Modelo | Exactitud global | Kappa | F1 macro |
 |---|---:|---:|---:|
 | Random Forest | 89,6 % | 0,861 | 0,899 |
